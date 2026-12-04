@@ -3,4 +3,5 @@ __pycache__/
 
 /Input/
 /Output/
-/ttt.py
+/histogramm/Histogramme/
+/splitCSV.py

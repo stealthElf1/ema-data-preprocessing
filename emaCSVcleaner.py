@@ -1,4 +1,3 @@
-
 """
 Brings every study day of every alias to exactly 3 beeps (morning, noon, evening).
 
